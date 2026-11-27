@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <title>Projects Under Construction | Koteswararao Kanaparthi</title>
+  <meta name="description" content="Project repositories and live demos are under active development. Check back soon." />
+  <meta name="robots" content="noindex, follow" />
+  <meta name="theme-color" content="#090e11" />
+  <meta name="author" content="Koteswararao Kanaparthi" />
+
+  <link rel="canonical" href="https://Nani123547.github.io/koteswararao-portfolio/under-construction.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="uc-body">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="header is-scrolled" id="header">
+    <nav class="nav container" aria-label="Primary">
+      <a href="index.html#home" class="nav__logo" aria-label="Koteswararao Kanaparthi home">
+        <span class="nav__logo-code">&lt;/&gt;</span> KK
+      </a>
+
+      <button
+        class="nav__toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="nav__hamburger" aria-hidden="true"></span>
+      </button>
+
+      <div class="nav__menu" id="navMenu">
+        <ul class="nav__list">
+          <li><a href="index.html#home" class="nav__link">Home</a></li>
+          <li><a href="index.html#about" class="nav__link">About</a></li>
+          <li><a href="index.html#skills" class="nav__link">Skills</a></li>
+          <li><a href="index.html#experience" class="nav__link">Experience</a></li>
+          <li><a href="index.html#projects" class="nav__link active">Projects</a></li>
+          <li><a href="index.html#contact" class="nav__link">Contact</a></li>
+        </ul>
+        <a href="index.html#contact" class="btn btn--gradient btn--sm nav__cta">Let's Talk <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="uc-main">
+    <section class="uc-hero section" aria-labelledby="uc-heading">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="blob blob--1"></div>
+        <div class="blob blob--2"></div>
+        <div class="blob blob--3"></div>
+        <div class="grid-dots"></div>
+      </div>
+
+      <div class="container uc-hero__inner">
+        <div class="uc-card glass reveal is-visible">
+          <span class="pill-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            IN DEVELOPMENT
+          </span>
+
+          <p class="eyebrow">Projects status</p>
+          <h1 id="uc-heading" class="uc-title">
+            Projects under<br /><span class="text-gradient">construction.</span>
+          </h1>
+
+          <p class="uc-lead">
+            Repositories and live demos are still being built, polished, and deployed.
+            Nothing here is production-ready yet — check back soon for code and demos.
+          </p>
+
+          <div class="uc-terminal glass" aria-hidden="true">
+            <div class="uc-terminal__bar">
+              <span></span><span></span><span></span>
+              <code>status.sh</code>
+            </div>
+            <pre class="uc-terminal__body"><code><span class="uc-cmt"># portfolio project pipeline</span>
+<span class="uc-key">status</span>: <span class="uc-str">"under_construction"</span>
+<span class="uc-key">github</span>: <span class="uc-str">"coming_soon"</span>
+<span class="uc-key">live_demo</span>: <span class="uc-str">"coming_soon"</span>
+<span class="uc-key">progress</span>: <span class="uc-num">building…</span></code></pre>
+          </div>
+
+          <div class="uc-meta">
+            <div class="uc-meta__item">
+              <span class="uc-meta__label">ETA</span>
+              <span class="uc-meta__value">Shipping soon</span>
+            </div>
+            <div class="uc-meta__item">
+              <span class="uc-meta__label">State</span>
+              <span class="uc-meta__value">Active development</span>
+            </div>
+            <div class="uc-meta__item">
+              <span class="uc-meta__label">Access</span>
+              <span class="uc-meta__value">Not public yet</span>
+            </div>
+          </div>
+
+          <div class="uc-actions">
+            <a href="index.html#projects" class="btn btn--gradient">Back to Projects <span aria-hidden="true">←</span></a>
+            <a href="index.html#contact" class="btn btn--outline">Get in Touch <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__bottom" style="border-top: none; padding-top: 0;">
+      <p>© 2026 Koteswararao Kanaparthi. Built with HTML, CSS &amp; JS.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const toggle = document.getElementById("navToggle");
+      const menu = document.getElementById("navMenu");
+      if (!toggle || !menu) return;
+      const close = () => {
+        menu.classList.remove("is-open");
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.setAttribute("aria-label", "Open menu");
+      };
+      toggle.addEventListener("click", () => {
+        const open = menu.classList.toggle("is-open");
+        toggle.setAttribute("aria-expanded", String(open));
+        toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      });
+      menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", close));
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") close();
+      });
+    })();
+  </script>
+</body>
+</html>

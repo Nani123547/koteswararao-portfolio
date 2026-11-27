@@ -14,8 +14,11 @@ const CONFIG = {
   name: "Koteswararao Kanaparthi",
 };
 
+/** Shared destination while projects are still in development. */
+const UNDER_CONSTRUCTION_PAGE = "under-construction.html";
+
 /**
- * Projects data — edit github / live links when repos are ready.
+ * Projects data — github / live currently point to the under-construction page.
  * category: "ml-data" | "cloud-devops" | "full-stack"
  */
 const projects = [
@@ -26,10 +29,8 @@ const projects = [
       "RAG assistant that answers EV maintenance and fault questions from public documents, with page-level citations and a safe fallback when the answer isn't found.",
     tags: ["RAG", "FastAPI", "Hybrid Search", "Groq", "Hugging Face"],
     category: "ml-data",
-    github: "https://github.com/Nani123547/ev-service-manual-copilot",
-    live: "https://huggingface.co/spaces/Nani123547/ev-service-manual-copilot",
-    githubReady: false,
-    liveReady: false,
+    github: UNDER_CONSTRUCTION_PAGE,
+    live: UNDER_CONSTRUCTION_PAGE,
     gradient: ["#312e81", "#6366f1", "#22d3ee"],
   },
   {
@@ -39,10 +40,8 @@ const projects = [
       "FastAPI service where you submit a prediction job, get a job ID, and poll for the result. Includes Swagger docs, Docker, and CI/CD that tests and deploys on every push.",
     tags: ["FastAPI", "Async Queue", "Docker", "GitHub Actions", "pytest"],
     category: "cloud-devops",
-    github: "https://github.com/Nani123547/ml-inference-async-api",
-    live: "https://ml-inference-async-api.onrender.com/docs",
-    githubReady: false,
-    liveReady: false,
+    github: UNDER_CONSTRUCTION_PAGE,
+    live: UNDER_CONSTRUCTION_PAGE,
     gradient: ["#164e63", "#06b6d4", "#6366f1"],
   },
   {
@@ -52,10 +51,8 @@ const projects = [
       "Upload or generate equipment sensor data and an ML model flags likely failures, charted with a 0-100 risk score and a sensitivity slider.",
     tags: ["Python", "scikit-learn", "Anomaly Detection", "Gradio"],
     category: "ml-data",
-    github: "https://github.com/Nani123547/predictive-maintenance-anomaly-detector",
-    live: "https://huggingface.co/spaces/Nani123547/predictive-maintenance-anomaly-detector",
-    githubReady: false,
-    liveReady: false,
+    github: UNDER_CONSTRUCTION_PAGE,
+    live: UNDER_CONSTRUCTION_PAGE,
     gradient: ["#4c1d95", "#8b5cf6", "#f472b6"],
   },
   {
@@ -65,10 +62,8 @@ const projects = [
       "Real-time dashboard streaming simulated sensor data over WebSocket, with a data-validation step, a devices-online counter, and a replay mode.",
     tags: ["FastAPI", "WebSocket", "Pandas", "Chart.js"],
     category: "full-stack",
-    github: "https://github.com/Nani123547/live-telemetry-dashboard",
-    live: "https://huggingface.co/spaces/Nani123547/live-telemetry-dashboard",
-    githubReady: false,
-    liveReady: false,
+    github: UNDER_CONSTRUCTION_PAGE,
+    live: UNDER_CONSTRUCTION_PAGE,
     gradient: ["#1e3a8a", "#3b82f6", "#a78bfa"],
   },
   {
@@ -78,10 +73,8 @@ const projects = [
       "RAG assistant for public regulatory documents that cites its sources, refuses when the answer isn't supported, and ships with a published evaluation pass rate.",
     tags: ["RAG", "Streamlit", "Sentence-Transformers", "Evaluation"],
     category: "ml-data",
-    github: "https://github.com/Nani123547/banking-compliance-qa-assistant",
-    live: "https://banking-compliance-qa-assistant.streamlit.app",
-    githubReady: false,
-    liveReady: false,
+    github: UNDER_CONSTRUCTION_PAGE,
+    live: UNDER_CONSTRUCTION_PAGE,
     gradient: ["#0f766e", "#14b8a6", "#6366f1"],
   },
 ];
@@ -314,12 +307,8 @@ function renderProjects(filter) {
             ${p.tags.map((t) => `<span class="tag">${escapeHtml(t)}</span>`).join("")}
           </div>
           <div class="project-card__actions">
-            ${p.github.includes("Nani123547")
-              ? '<span class="project-card__pending">Repository coming soon</span>'
-              : `<a class="btn btn--outline" href="${escapeHtml(p.github)}" target="_blank" rel="noopener noreferrer" aria-label="View ${escapeHtml(p.title)} on GitHub">GitHub ↗</a>`}
-            ${p.live.includes("Nani123547")
-              ? '<span class="project-card__pending">Demo in progress ↗</span>'
-              : `<a class="btn btn--gradient" href="${escapeHtml(p.live)}" target="_blank" rel="noopener noreferrer" aria-label="Open ${escapeHtml(p.title)} demo">Live Demo ↗</a>`}
+            <a class="btn btn--outline" href="${escapeHtml(p.github)}" aria-label="${escapeHtml(p.title)} GitHub — under construction">GitHub ↗</a>
+            <a class="btn btn--gradient" href="${escapeHtml(p.live)}" aria-label="${escapeHtml(p.title)} live demo — under construction">Live Demo ↗</a>
           </div>
         </div>
       </article>`
