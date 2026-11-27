@@ -28,6 +28,8 @@ const projects = [
     category: "ml-data",
     github: "https://github.com/Nani123547/ev-service-manual-copilot",
     live: "https://huggingface.co/spaces/Nani123547/ev-service-manual-copilot",
+    githubReady: false,
+    liveReady: false,
     gradient: ["#312e81", "#6366f1", "#22d3ee"],
   },
   {
@@ -39,6 +41,8 @@ const projects = [
     category: "cloud-devops",
     github: "https://github.com/Nani123547/ml-inference-async-api",
     live: "https://ml-inference-async-api.onrender.com/docs",
+    githubReady: false,
+    liveReady: false,
     gradient: ["#164e63", "#06b6d4", "#6366f1"],
   },
   {
@@ -50,6 +54,8 @@ const projects = [
     category: "ml-data",
     github: "https://github.com/Nani123547/predictive-maintenance-anomaly-detector",
     live: "https://huggingface.co/spaces/Nani123547/predictive-maintenance-anomaly-detector",
+    githubReady: false,
+    liveReady: false,
     gradient: ["#4c1d95", "#8b5cf6", "#f472b6"],
   },
   {
@@ -61,6 +67,8 @@ const projects = [
     category: "full-stack",
     github: "https://github.com/Nani123547/live-telemetry-dashboard",
     live: "https://huggingface.co/spaces/Nani123547/live-telemetry-dashboard",
+    githubReady: false,
+    liveReady: false,
     gradient: ["#1e3a8a", "#3b82f6", "#a78bfa"],
   },
   {
@@ -72,6 +80,8 @@ const projects = [
     category: "ml-data",
     github: "https://github.com/Nani123547/banking-compliance-qa-assistant",
     live: "https://banking-compliance-qa-assistant.streamlit.app",
+    githubReady: false,
+    liveReady: false,
     gradient: ["#0f766e", "#14b8a6", "#6366f1"],
   },
 ];
