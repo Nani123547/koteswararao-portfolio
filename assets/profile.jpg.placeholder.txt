@@ -1,0 +1,6 @@
+Replace this note by adding your real photo as:
+
+  assets/profile.jpg
+
+Recommended: square JPEG, 600×600 or larger, under 200 KB.
+Until then the site shows a stylish "KK" initials fallback.

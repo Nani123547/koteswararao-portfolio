@@ -1,0 +1,6 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+
+# Update this URL after you deploy (replace Nani123547)
+Sitemap: https://Nani123547.github.io/koteswararao-portfolio/sitemap.xml
